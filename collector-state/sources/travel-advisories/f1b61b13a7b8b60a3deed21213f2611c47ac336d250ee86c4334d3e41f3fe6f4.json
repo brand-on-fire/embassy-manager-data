@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "itemHash": "5add112a8061e3ec5f86dc06594ff35259ee354e05060a49e722e50d338602af",
+      "publishedAt": "2026-11-30",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html"
+    },
+    {
       "itemHash": "d5964ea6e82d1c502ad9dd4d4437b32b155c60904613b954e28595de3de6ac2e",
       "publishedAt": "2026-11-24",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html"
@@ -986,11 +991,6 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.vut.html"
     },
     {
-      "itemHash": "76f360032793df7c97a268d38de1ee6e68275d00b9bd5fea7f41c39bb07f123c",
-      "publishedAt": "2025-05-15",
-      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html"
-    },
-    {
       "itemHash": "ca3bf3fe612e4f4c7547ead2587d3e4def6f12eeafc4021ceb0839e1f9362205",
       "publishedAt": "2025-05-13",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.deu.html"
@@ -1091,6 +1091,6 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html"
     }
   ],
-  "sourceHash": "b1854d471eb9082090925f23d830fa4944ee412dc032bfa5c84aca227f03e6ff",
+  "sourceHash": "f1b61b13a7b8b60a3deed21213f2611c47ac336d250ee86c4334d3e41f3fe6f4",
   "sourceId": "travel-advisories"
 }
