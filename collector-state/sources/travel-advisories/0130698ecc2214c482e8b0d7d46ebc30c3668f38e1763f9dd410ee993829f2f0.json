@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "itemHash": "0afbe87f1e2c98764e55d545d2ac2eb9185d20c489ee8c0cecd4c1863c3bc696",
+      "publishedAt": "2026-12-02",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html"
+    },
+    {
+      "itemHash": "feebbb1e7a99f716430f9d40d07013e02246a64e4cecdd5c5c3a1f7441af7493",
+      "publishedAt": "2026-12-01",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gtm.html"
+    },
+    {
+      "itemHash": "dac2725c246c3f84359e1da05d00e104a87166b9f3ec773f872ddc6f05362525",
+      "publishedAt": "2026-12-01",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
+    },
+    {
+      "itemHash": "03c8c69a9dc36580faa79e394a64a71fb21ca01d05304ba81ea9fdf4601e6ebe",
+      "publishedAt": "2026-12-01",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bmu.html"
+    },
+    {
       "itemHash": "fc9cb5ff0e4723624d7c15de54a3a1e2d8d6c542dbc21d96ad69ca786aa6b32e",
       "publishedAt": "2026-12-01",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html"
@@ -9,21 +29,6 @@
       "itemHash": "1ffe07b006ec1ed1585ff30dc0513c0a1a594712b06547bc24ea20228eebbde7",
       "publishedAt": "2026-12-01",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html"
-    },
-    {
-      "itemHash": "feebbb1e7a99f716430f9d40d07013e02246a64e4cecdd5c5c3a1f7441af7493",
-      "publishedAt": "2026-12-01",
-      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gtm.html"
-    },
-    {
-      "itemHash": "6ae8121e0ae56fb9bb71fe43fc25a5d43dda98b02b1e36862017cb3d7c5cc6a8",
-      "publishedAt": "2026-12-01",
-      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
-    },
-    {
-      "itemHash": "03c8c69a9dc36580faa79e394a64a71fb21ca01d05304ba81ea9fdf4601e6ebe",
-      "publishedAt": "2026-12-01",
-      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bmu.html"
     },
     {
       "itemHash": "3ad5052c7f1acbee69df3a955f61a7d0acb48f43a9cff3116e07806e2a01a98a",
@@ -36,7 +41,7 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html"
     },
     {
-      "itemHash": "d5964ea6e82d1c502ad9dd4d4437b32b155c60904613b954e28595de3de6ac2e",
+      "itemHash": "957905ed73cfc3274129fab61265ce43c04f2913296d8cf0bf70c1a56eed4881",
       "publishedAt": "2026-11-24",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html"
     },
@@ -646,11 +651,6 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dma.html"
     },
     {
-      "itemHash": "7396237dcef34e6a23adbd17e846f80cad71b23a92f9a08204a0dda9b40f193b",
-      "publishedAt": "2026-05-20",
-      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html"
-    },
-    {
       "itemHash": "970c4460b469ef01aba9b8d6a7ab6d63f4a1190b3fe5e10338dcb2b33ad3d12f",
       "publishedAt": "2026-05-18",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hrv.html"
@@ -1091,6 +1091,6 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zmb.html"
     }
   ],
-  "sourceHash": "e905053ea1f8b410829d8a9e84427d4a2d29c8cf3dccc57eba918c0cb931ef91",
+  "sourceHash": "0130698ecc2214c482e8b0d7d46ebc30c3668f38e1763f9dd410ee993829f2f0",
   "sourceId": "travel-advisories"
 }
