@@ -1,11 +1,6 @@
 {
   "items": [
     {
-      "itemHash": "9c790dffb64e0ee74dfa20880e4a1c0551132beaa4db5b87bb84cb9050149189",
-      "publishedAt": "2026-08-08T08:00:00Z",
-      "url": "https://www.govinfo.gov/app/details/FR-2026-08-10"
-    },
-    {
       "itemHash": "d7869d4c98c4c7d3598c03e8ffa77a8de2ffc8cbeec1c634b1ca11f20f47e42e",
       "publishedAt": "2026-08-11T17:17:00Z",
       "url": "https://www.govinfo.gov/app/details/FR-2026-08-11"
@@ -486,21 +481,21 @@
       "url": "https://www.govinfo.gov/app/details/FR-2026-12-02"
     },
     {
-      "itemHash": "19185180c232e87fd343a4ce02439117faeae3ea4e85cce27b2dfd5c70402c0f",
-      "publishedAt": "2026-12-03T13:37:02Z",
-      "url": "https://www.govinfo.gov/app/details/FR-2026-12-03"
-    },
-    {
       "itemHash": "f96ab0bf3e8ead1266a472a630f2555cd97fe359a6920fab26a00115fee0dd56",
       "publishedAt": "2026-12-04T15:50:00Z",
       "url": "https://www.govinfo.gov/app/details/FR-2026-12-04"
     },
     {
-      "itemHash": "dcfed206f3930ecf6c393495780aef2808e6df5d77a05002cfe47ff0e7b5c532",
+      "itemHash": "af0280c30b4ce7fcb3379224baff96d9c55fec0ff9245cdf7e06139afe75e379",
       "publishedAt": "2026-12-05T07:31:00Z",
       "url": "https://www.govinfo.gov/app/details/FR-2026-12-07"
+    },
+    {
+      "itemHash": "a678dd7acd49a8420af3883d3398f838434f036f1883bff98f5d5b0f0538f2f1",
+      "publishedAt": "2026-12-07T21:04:00Z",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-12-03"
     }
   ],
-  "sourceHash": "586faaaeeb4e92342a8d6fcebed3e0b7c55abd9f5d44fc2161c6ac4087053853",
+  "sourceHash": "69ca18129f12a1473bdfde74d1a8445b25e577f31cd319790e90edcf2781f83b",
   "sourceId": "federal-register"
 }
