@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "itemHash": "f153c6746c77b76203f80e4b1bff78fa4383075fc5051c7692c066b49beafc1f",
-      "publishedAt": "2026-08-11T22:05:00Z",
-      "url": "https://www.govinfo.gov/app/details/FR-2023-12-14"
-    },
-    {
-      "itemHash": "f37bda8560433f2781dc8fb97bb689ec5178eef2ef90df5240302213e77b0f7d",
-      "publishedAt": "2026-08-12T05:31:00Z",
-      "url": "https://www.govinfo.gov/app/details/FR-2026-08-12"
-    },
-    {
       "itemHash": "88fb51cd280f608090d09b1728e6c387d108cd9030a1582b448cb3661bbd46ae",
       "publishedAt": "2026-08-12T21:56:00Z",
       "url": "https://www.govinfo.gov/app/details/FR-2026-08-04"
@@ -486,16 +476,26 @@
       "url": "https://www.govinfo.gov/app/details/FR-2026-12-07"
     },
     {
-      "itemHash": "3d71e8295ee5ff5408e294ed165555f5df30120bd3fc17b42fd32fd9a7ac0ea5",
-      "publishedAt": "2026-12-08T16:59:00Z",
+      "itemHash": "113dae76347ea9e94f95202c848f26caa02acc97f44b4d1ba56f9f03b7b689da",
+      "publishedAt": "2026-12-08T17:05:00Z",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-12-03"
+    },
+    {
+      "itemHash": "4c3910f5e9779a1f73363c2a8dda50f4721e96ce4ce714dad3bdf1039b0a8972",
+      "publishedAt": "2026-12-08T22:55:00Z",
       "url": "https://www.govinfo.gov/app/details/FR-2026-12-08"
     },
     {
-      "itemHash": "5d76cd255fa775c1552a5adddf93ccaa56c6138aba8d93c4bab5c81217e54648",
-      "publishedAt": "2026-12-08T17:05:00Z",
-      "url": "https://www.govinfo.gov/app/details/FR-2026-12-03"
+      "itemHash": "41c51e5ec71afd3c0b5454dfee7c33a5d5e1a2e896e6f2da415737e2c5390074",
+      "publishedAt": "2026-12-09T17:49:00Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1995-04-19"
+    },
+    {
+      "itemHash": "8391c176e3580609f44a48a3ce41a51e1331b0c6d59d54742a19221537da6c1c",
+      "publishedAt": "2026-12-09T18:47:00Z",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-12-09"
     }
   ],
-  "sourceHash": "0e29fc7c411d71c21c5279c015dc59b179df84d9370c836353c0daddf0306b47",
+  "sourceHash": "cf6962a4e131500fc43b7923e8d5251defabcb676e6cb15c00a6a5d5d11cf89f",
   "sourceId": "federal-register"
 }
