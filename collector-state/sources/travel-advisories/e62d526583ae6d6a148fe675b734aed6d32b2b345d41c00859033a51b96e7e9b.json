@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "itemHash": "b34116d8e43e2d5411c6332f3b10d5e7047243019f32d21cb4b8915af02fa03a",
+      "publishedAt": "2026-12-11",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
+    },
+    {
+      "itemHash": "64595f002cd5b42844bc7c44a3276bd354a58d5b4de9fc297938131b7cf6f84a",
+      "publishedAt": "2026-12-11",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html"
+    },
+    {
       "itemHash": "0afbe87f1e2c98764e55d545d2ac2eb9185d20c489ee8c0cecd4c1863c3bc696",
       "publishedAt": "2026-12-02",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html"
@@ -89,11 +99,6 @@
       "itemHash": "1bf4c2cd91758137602c9d7119a0e8d70b454c77a062d92f3239e22296df7306",
       "publishedAt": "2026-10-23",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html"
-    },
-    {
-      "itemHash": "78e04f8e389446aa3318357f91acd27b494a6edbd6464049632b195f36a57c8f",
-      "publishedAt": "2026-10-23",
-      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
     },
     {
       "itemHash": "a0c4bb27e91046a110853b448bfc59a6a27668596a01f683826a5118aa7a551c",
@@ -746,11 +751,6 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html"
     },
     {
-      "itemHash": "21f1030b07c4efb6ee0d997fd3ca5e0428bcaa2baef3ecd3655b1a1cf575d1e0",
-      "publishedAt": "2026-04-10",
-      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html"
-    },
-    {
       "itemHash": "ba54a0dc00b0a0b35dc18fa20031894773e38cd430d7e2a7da8adc1ec1121df8",
       "publishedAt": "2026-04-08",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lux.html"
@@ -1091,6 +1091,6 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zmb.html"
     }
   ],
-  "sourceHash": "7919c0c9e0c58feb70139a9f2aed16acba278f0455e77c1f3a2bb06bf83f0f68",
+  "sourceHash": "e62d526583ae6d6a148fe675b734aed6d32b2b345d41c00859033a51b96e7e9b",
   "sourceId": "travel-advisories"
 }

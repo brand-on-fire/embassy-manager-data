@@ -491,11 +491,16 @@
       "url": "https://www.govinfo.gov/app/details/FR-2026-12-11"
     },
     {
-      "itemHash": "d350d59249f983f560d2d049f3d82d9838076a1a125c54481a49687e281b7892",
+      "itemHash": "5122359c3f8a61c7702c95053f9661b8cfb1c70e0b4326ff45bdb4b14998a6f0",
       "publishedAt": "2026-12-11T16:39:00Z",
       "url": "https://www.govinfo.gov/app/details/FR-2026-12-01"
+    },
+    {
+      "itemHash": "f2869f0fe305d7363b40283dc18734c7e9766589b911e83e6f26083f766d16a6",
+      "publishedAt": "2026-12-12T10:36:00Z",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-12-14"
     }
   ],
-  "sourceHash": "cd789b97d286323d4bbb73b980734ea23dd6e1030cbf4fcb72d9e52e8ca72814",
+  "sourceHash": "e9c24d431f60fbf1e77a46b506283c0474af1b55e649e88a63b74334e7473bd5",
   "sourceId": "federal-register"
 }
