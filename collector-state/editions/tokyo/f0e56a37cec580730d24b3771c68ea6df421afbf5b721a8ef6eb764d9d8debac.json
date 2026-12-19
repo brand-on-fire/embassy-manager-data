@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-20",
   "events": [
     {
       "id": "japan-travel-advisory-2025-05-15",
@@ -82,12 +82,12 @@
       "topic": "Trade policy review"
     }
   ],
-  "generatedAt": "2026-12-18T02:11:09.514101Z",
+  "generatedAt": "2026-12-19T22:02:23.945548Z",
   "postId": "tokyo",
   "schemaVersion": 1,
   "warnings": [
     {
-      "lastVerifiedAt": "2026-12-17T23:02:39.541841Z",
+      "lastVerifiedAt": "2026-12-19T22:02:23.945548Z",
       "sourceId": "travel-advisories",
       "status": "awaiting-review"
     }
