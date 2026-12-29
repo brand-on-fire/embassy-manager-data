@@ -146,7 +146,7 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html"
     },
     {
-      "itemHash": "c7bc0dade98eebe0505e7b1db9c88094b1ad84fe1a00a6231969951baad97b29",
+      "itemHash": "36560bd767e2a9edd6c09dc839a9c79006f58d2ea54d0d2884ceea76385fed2c",
       "publishedAt": "2026-10-19",
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ken.html"
     },
@@ -1091,6 +1091,6 @@
       "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zmb.html"
     }
   ],
-  "sourceHash": "ea9cd4aa7bf2b0283739a88a5e874e56c96f3433b14e8eead89c87c34993bf6c",
+  "sourceHash": "c127d7a3a066b3e3a8497d71880dee2204cfdba81d5eed8b380a473bd082058f",
   "sourceId": "travel-advisories"
 }
