@@ -1,0 +1,506 @@
+{
+  "items": [
+    {
+      "itemHash": "5f2979db51c4017869f7451257bbd0a32dc600031ace66353ccddbc39b940cb9",
+      "publishedAt": "2026-12-31T23:44:14Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-11-16"
+    },
+    {
+      "itemHash": "e7543055f7229efc67c76b7f415c2ff02efd9cc2f49e7832f1ab05088e0026c5",
+      "publishedAt": "2026-12-31T23:44:14Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-09-01"
+    },
+    {
+      "itemHash": "4a136a5e29d8013a8e8df5e3c466fe583038cfa8c22475023ffd20e63efe4732",
+      "publishedAt": "2026-12-31T23:44:14Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-11-10"
+    },
+    {
+      "itemHash": "d58491a1a1096e475ce995acabd939209a924bc86bdfe3a666c4491438894804",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-12-13"
+    },
+    {
+      "itemHash": "124495b75628ee9e856481a568aa39c6c9710b077185552dcd321d491485f78e",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-11-24"
+    },
+    {
+      "itemHash": "f52b5801936eb21e4507d01156ef0d10e09b092fcee02d333945651ddf40dfad",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-12-03"
+    },
+    {
+      "itemHash": "a60a5d2840eea954b80f8d58e43873661e57afa7d38ed46d34f852a0a3d13b41",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-11-30"
+    },
+    {
+      "itemHash": "86b495487e691cd2f486bdfb7c063e5abbe1a556c0540978371489c0c2da8270",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-09-23"
+    },
+    {
+      "itemHash": "eeb1206c3543dd6fb16a5d1e1dd6be29bcbdfa6454808c78b3e706e9d3078cdc",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-12-16"
+    },
+    {
+      "itemHash": "0fc6d9708c6ce6f060236da0ef51ad86b9fa3bcd8ad20cea477a37090b072b77",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-12-27"
+    },
+    {
+      "itemHash": "0ebe8613cd167750559c869f28f82b30c2ac77b8002f9c90fb96e009c805d7a7",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-12-08"
+    },
+    {
+      "itemHash": "5f31e0d6779670c625e7e5dc0ba55d042177f5de4edb82a6e895527bcbed3480",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-12-21"
+    },
+    {
+      "itemHash": "6dd6284861fb3e99fe8d6902598335b099dd693b6f544da63406bcb42aac2ce5",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-01-05"
+    },
+    {
+      "itemHash": "02038a5334b92b4bfbcf96dd77c9547d639229e02187b79cff4043ef22baa1f5",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-01-10"
+    },
+    {
+      "itemHash": "232d99dad232023f419efe508482606dda3f64ca0a6a19bc6a27f4008dd51ce9",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-11-19"
+    },
+    {
+      "itemHash": "4b593994a2befd3c0a1b6e116dbec45a1eaff43056ffe0ec1d662bc816368d64",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-01-19"
+    },
+    {
+      "itemHash": "64d64da77269c14e2c6f5c052f296ba11221ee9ec1cb666d0903a9fca4853e33",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-01-24"
+    },
+    {
+      "itemHash": "323827f2c33fd79bc2a536db56bd8c75266c82a95245a88cded1bb1b2ce873f0",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-01-27"
+    },
+    {
+      "itemHash": "8f160f25fe372cbd2c2010b1d08663ab80832625626f458b3012db6578e2a6ef",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-01-13"
+    },
+    {
+      "itemHash": "fe01c687ac4fa27b88660a9b49d371942c2c4fe89991e2bd4971b436c680d9d5",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-02-04"
+    },
+    {
+      "itemHash": "77b3662ac1d29b450de7a3318f5b69e9854868ff83b8d7b70addeb879ce840b0",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-02-01"
+    },
+    {
+      "itemHash": "f194b117946dddb2a06e545fd37ebf49868d7c0fc542dc0734cb88690dfa945b",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-02-09"
+    },
+    {
+      "itemHash": "f02c6cb1ee0001a78dfbd4b2a9aa539d18357a17cd18f01d56c83d519247cafb",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-02-14"
+    },
+    {
+      "itemHash": "cbeefedd2b92d4c987a1f6bd26d0e22a55c701d8ba2653dc0e8d6c5187275376",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-10-25"
+    },
+    {
+      "itemHash": "5f47f1985d25e22bca7f3fb53b4ea6cd9d24e71e575c7eca1ccec8da8fefd2ce",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-02-17"
+    },
+    {
+      "itemHash": "a117ebb78a68c839bf660ee27f0b69e27551db3422ff8ee7e321dad7e0664b2a",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-02-23"
+    },
+    {
+      "itemHash": "fcea56a157f7c78e10f9f78eb0244724854c0597b0c75e07bc3b8faace8684cf",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-03-08"
+    },
+    {
+      "itemHash": "da4e4a9d2c569b430830d5bac952adc042c3dc3435f8b821378622e5d7988af6",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-03-03"
+    },
+    {
+      "itemHash": "9ddd69ab476e9a34c1ba1331d21108950cfde96fe7098c13bd88831e021ff652",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1993-12-30"
+    },
+    {
+      "itemHash": "28a9c386ee898643fea19fb7d437bc3b57d4d36c36470ef6d22b3283f65dc4cc",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-03-11"
+    },
+    {
+      "itemHash": "98a1956e2b692e336b82362814202b4178c0f46345abbfc3eae93ff0f572c254",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-02-28"
+    },
+    {
+      "itemHash": "160eacede5f9e338440f490c6fd06b8b8dcbbb6bd0e79cea581473924c654bca",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-03-21"
+    },
+    {
+      "itemHash": "bdebc3c02ebf8560b4612676d6e2b5b470fd5c4bbaa71c96073cb27396c1d0ea",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-03-16"
+    },
+    {
+      "itemHash": "2d17d7ddf99c49a25da319319dc63a24efa41fe4596681100ff2f1fed7906757",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-03-29"
+    },
+    {
+      "itemHash": "40dbf1b6b52f2281dbee5532f0992b7b4f2ae8fa2787e213d7fbb7f21565f04e",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-03-24"
+    },
+    {
+      "itemHash": "0bf27c200296fb20802249a7e9701664cd545f449560f6b5ba8e800f0f169a3d",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-04-11"
+    },
+    {
+      "itemHash": "c9ccdc1f736723c380ff15492b2f5ef9676f722ffd27b1443f14de2dbb576206",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-04-06"
+    },
+    {
+      "itemHash": "60834417e528afa3b99c83fa395d72d2c3d836730561e6178ea482ef7c0263b4",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-04-19"
+    },
+    {
+      "itemHash": "2da84c131a08dcbe1b6e1d9037e7c950c8c098fd480ea22163187cd61ed88005",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-04-14"
+    },
+    {
+      "itemHash": "7901e47caa8819c60ab74db9b8781366ad3b2e5888127beca6656b5cc08eb082",
+      "publishedAt": "2026-12-31T23:44:15Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-04-28"
+    },
+    {
+      "itemHash": "fafaf7141aee7abd9e401de94f8fcae76eb78dd4f18e7e6d4b23a26b58a6b653",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-04-01"
+    },
+    {
+      "itemHash": "6026995955494797dfdd3c5fa4bb2e2ed9c72f63739e783ad6a05e5e4107d2b3",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-05-03"
+    },
+    {
+      "itemHash": "68b36fc66a80ae05db782591b589ff3291a25e887efd4ac95da5cd00ba9ba3a4",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-05-06"
+    },
+    {
+      "itemHash": "df88cc4a35c32927522254c1bccba5ac1f56852834d4c68b02ea0bab5a96f690",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-04-22"
+    },
+    {
+      "itemHash": "ae53437e869f807beb674bf8049d778fd00895cbc1f7109ac8d85af74926efc0",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-05-24"
+    },
+    {
+      "itemHash": "33eb313edcea1decb5bcd89ace52d801b836096f2853c1919ba1e98e459afd9a",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-05-11"
+    },
+    {
+      "itemHash": "fa3ffe6b9a37732ca0a0861a21df42ab321754163ed7e2d36245cc21e62fe3da",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-06-07"
+    },
+    {
+      "itemHash": "7745e17d333aa050c63efd0f6dc32cd77cdbbc37ceebf3cef9523142692e00ae",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-05-19"
+    },
+    {
+      "itemHash": "07152a43a2693fae0c861d94ac319609e386427e9d5d6b1f771a6d83b91ee0f4",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-05-16"
+    },
+    {
+      "itemHash": "cfc9b7c846e37f46641eb7be073b05e24f120ee630774ca1df98039420948d3e",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-06-02"
+    },
+    {
+      "itemHash": "751bc5d28505c9e0d679bfbf1bfc7ae3ccd9c553a0ef9e357df4c7a63f774fc4",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-06-15"
+    },
+    {
+      "itemHash": "3df8c02b9a1daa3f4ced218a7d22eb8b97dd25756257d9b0c3b7c13f1ca7d07b",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-06-28"
+    },
+    {
+      "itemHash": "dc669ce76c193f841c25b2c584975865bbfdbcd5fbb0bac77905fdfb4cba0393",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-05-27"
+    },
+    {
+      "itemHash": "d7478bdffb61b8124588670c99730e5db9efdcc4770a8182dbd837bbfc2a6437",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-06-23"
+    },
+    {
+      "itemHash": "872436fd73191e0a4f88a2d9036364148dc657da20a511e21b8378c21473cd70",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-06-10"
+    },
+    {
+      "itemHash": "112477935dd2f2d6492d9bfab0dce12d9a3a18d43912be0b44944f2d6ad22527",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-07-12"
+    },
+    {
+      "itemHash": "1fe2e32ec51cab620dd1792f3940d75dfe110d3b32f05e6ac2e6d87a77b8c344",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-07-07"
+    },
+    {
+      "itemHash": "07f60b9ebf33e0d4f569dc52e1cde2a16b05775a07f32ceb9f4aeb5d389e4258",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-06-20"
+    },
+    {
+      "itemHash": "8b2ce7016e89f86a7ff40ef383aae75aa897d2f89ce089bac9dd56732146b850",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-02"
+    },
+    {
+      "itemHash": "c6638d2dcd538688ea9b7fa7abf261011c0de762716b94f9a07c6494135ded00",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-07-20"
+    },
+    {
+      "itemHash": "4fa1b0c0a32c5f72ecd62c460be64dc2a576ea250e027c72534bd85e982a5327",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-07-01"
+    },
+    {
+      "itemHash": "a8ec15e8c8dbb69c22d058b583c34adf1ef11e7baa7ec0362659dc89b4dcf051",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-07-25"
+    },
+    {
+      "itemHash": "ad930f1dabaa8c5b253176dff2cfb7732ab960b6cfbccae361a87283cc3babfc",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-05"
+    },
+    {
+      "itemHash": "4a2e5946ed5281889977b1c5426b964bd6452c109d24ae00e5d46e9c3797e2ba",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-07-28"
+    },
+    {
+      "itemHash": "076f4787eaa5a911c17b38631513168a92f58b045d86d3097bbadcd5157c9402",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-07-15"
+    },
+    {
+      "itemHash": "f3c22720cc84abfad2faf7cf9265f1aa64a5c819d9eb8a08b0520b1ae877fd2d",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-23"
+    },
+    {
+      "itemHash": "42035fc8331fd27bee86d720cd064bdf84aedef2057478cec10b22ef48703551",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-18"
+    },
+    {
+      "itemHash": "3074faebcdd737acb76ad14ced0daabf1d0f5221ec01c97ae2f9f6226d42f809",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-10"
+    },
+    {
+      "itemHash": "5f1d5c3571e8ebbb6476a0b14866fa45142c3f0ee21ba4a69406c56f45aa9896",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-15"
+    },
+    {
+      "itemHash": "a08d5f08a73b7abf9ed1debcc1aa54364d0358dda76126953f8bdcd6fa0df59f",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-31"
+    },
+    {
+      "itemHash": "d7a52096b1ee7d2fc19bf9be3587160f3cd7f24ff7f25d50e82d67084e30d2bc",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-09-06"
+    },
+    {
+      "itemHash": "24bef3dcab76509e9f88e6999d8055d6fd7a6e7bf583aceb03d52b33d6e6e073",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-09-14"
+    },
+    {
+      "itemHash": "16fe35ea74a26f9377f4aaeb4b109c7faac488eed0d279cbd1950afbfdacbfc0",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-08-26"
+    },
+    {
+      "itemHash": "aff4a44d432152a8be671cd447f91d0649bc28e72fbed42d5096f71c38beadc5",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-09-22"
+    },
+    {
+      "itemHash": "2fa0948d11a6f3b94c66426b5957df01dd2832c5e14724f48e33ba8bec9efba2",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-09-09"
+    },
+    {
+      "itemHash": "355080744341b697914010ac1734ed75bdc4fce4fbe030ff0d4968bf531aaf5e",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-10-05"
+    },
+    {
+      "itemHash": "4bca7e49d84ffb1ff99aa58f6c1c28a62499c1337e9c9463ca0f15ab589ffbe4",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-09-27"
+    },
+    {
+      "itemHash": "011656efbd4b9d14db890c4784cb48d34e226f7a1444faaa727c551d11b96d20",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-09-19"
+    },
+    {
+      "itemHash": "40fd3c6e9c7d96b1db797647aa2a6dd7935d17f0b9c715a43a82a783a3283628",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-10-11"
+    },
+    {
+      "itemHash": "eeec0314c7a7089b853c3065e34eef1dff31a5d2ecc21649c1c45c99d8c819c5",
+      "publishedAt": "2026-12-31T23:44:16Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-10-14"
+    },
+    {
+      "itemHash": "1253e5735ba6dce019a6add43dd8eced3dc2e2c1afe709fb58d98436b82df4a4",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-09-30"
+    },
+    {
+      "itemHash": "369f575067f069bd81c108619437ad8684ac0e9ca068f2b459f611766a0cc77b",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-10-19"
+    },
+    {
+      "itemHash": "0428270bca6b19a5a3c08d1444648358a5338443842e8b33e623687fb9829ea6",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-10-27"
+    },
+    {
+      "itemHash": "6ee8f0f1fa2fd831a20c66e84d16c8006cdbd61dffe9655f82a0c3cbbc2f817a",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-10-24"
+    },
+    {
+      "itemHash": "deeb0ee932bf7215886350b13b4675c6201d0037c1fc24db7028d65fee4f77b0",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-11-02"
+    },
+    {
+      "itemHash": "6666e58444734a6d0dc33e732536788a576dcc11b4ec873b41f6bce08a585fbe",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-11-07"
+    },
+    {
+      "itemHash": "4e04b22b2363251290fea1421c3c5ab372d9157f86a188d23b2db4d1b591975c",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-11-16"
+    },
+    {
+      "itemHash": "f51a8210f77f5ff22b4db116d485706fc999f52e5a72ef781aacb21c4eea7860",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-11-10"
+    },
+    {
+      "itemHash": "9229eee92d2de593e9e18fcd03d7c5452b102c226dc28009931d4820720f93b1",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-11-21"
+    },
+    {
+      "itemHash": "51c6d3f7e806272bdc2cc93402cf582506726bfaf827abcc54e2fcfad809528a",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-11-25"
+    },
+    {
+      "itemHash": "92b982ae75c55a502da2d6af687e895e81bee759150816a987b2d4dc9c44d91e",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-11-30"
+    },
+    {
+      "itemHash": "ee96e1d434f7f43e60b02db6422ddce1a6c47d4fb62c4bae7ac741bc92367fcd",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-12-05"
+    },
+    {
+      "itemHash": "e2650efb22a0003bcf822383831673bf2502bca15e2f43ae165596f736e0e0b3",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-12-13"
+    },
+    {
+      "itemHash": "1dfaf8b6441c7828bbf350b8810bd8565a1136264df8100030fccaf10b0d5600",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-12-08"
+    },
+    {
+      "itemHash": "2151d635aedc0dc5e4b3c27676c117af437388c732af86ac198fe5f4401bc9f5",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-12-31"
+    },
+    {
+      "itemHash": "67a23fa6ebf89dea841cd04194a7e7a42be2d5acaf2344677acb17d6af8c8cd9",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-12-21"
+    },
+    {
+      "itemHash": "860b2e2463318b0fba27b11e5142f04a6371a922f574cdd0193445326cc2af72",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-12-27"
+    },
+    {
+      "itemHash": "c0fedf5a826568b37ae25f17acd5baefc1ebed077cdcc59925b6b4887e39e4d9",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-12-16"
+    },
+    {
+      "itemHash": "40ed54814ec4286234593cae27664207aa3d193f4f61c92bef21d01d57c07920",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-2026-12-29"
+    },
+    {
+      "itemHash": "10c5164b6394ac0c0ef2ba8853d43fd629819b243a422dc41e5d65f289cb0517",
+      "publishedAt": "2026-12-31T23:44:17Z",
+      "url": "https://www.govinfo.gov/app/details/FR-1994-12-30"
+    }
+  ],
+  "sourceHash": "6008fbf14b0077d8b3731d388a292900624518f83f3503ce0a7a744eef9996bd",
+  "sourceId": "federal-register"
+}
