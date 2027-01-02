@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "events": [
     {
       "id": "methionine-final-sunset-review-2026-10-05",
@@ -47,7 +47,7 @@
       "topic": "Trade policy review"
     }
   ],
-  "generatedAt": "2027-01-01T08:07:13.887245Z",
+  "generatedAt": "2027-01-02T10:12:23.970073Z",
   "postId": "madrid",
   "schemaVersion": 1,
   "warnings": []
